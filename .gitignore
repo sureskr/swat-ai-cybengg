@@ -1,0 +1,39 @@
+## Build / IDE
+bin/
+obj/
+.vs/
+*.user
+*.userosscache
+*.suo
+*.cache
+
+## Publish / packaging
+**/publish/
+**/PublishOutputs*.txt
+*.zip
+
+## Runtime capture & media (local only)
+captures/
+**/captures/
+*.wav
+*.wave
+*.pcm
+*.mp3
+*.mp4
+
+## Logs
+logs/
+**/logs/
+*.log
+
+## Local configuration (never commit secrets)
+appsettings.json
+appsettings.Production.json
+appsettings.Development.json
+appsettings.*.local.json
+secrets.json
+
+## OS / tooling
+Thumbs.db
+Desktop.ini
+.DS_Store
